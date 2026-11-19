@@ -193,6 +193,7 @@ main .opacity-60 { opacity: 1; color: var(--muted); }
   .brand small { font-size: 12.5px; }
   .hd-in { gap: 4px 8px; flex-wrap: wrap; }
   .nav { margin-left: auto; }
+  .brand { flex: 1 1 0; } /* its line wraps first; the nav drops a row only when the name itself can't fit */
   .nav a { padding: 10px 8px; font-size: 14.5px; }
   .figure { font-size: 84px; }
   .hero h1 { font-size: 25px; margin-top: 10px; }
