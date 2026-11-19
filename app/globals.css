@@ -191,7 +191,8 @@ main .opacity-60 { opacity: 1; color: var(--muted); }
   .brand svg { width: 38px; height: 38px; }
   .brand b { font-size: 17px; white-space: nowrap; }
   .brand small { font-size: 12.5px; }
-  .hd-in { gap: 8px; }
+  .hd-in { gap: 4px 8px; flex-wrap: wrap; }
+  .nav { margin-left: auto; }
   .nav a { padding: 10px 8px; font-size: 14.5px; }
   .figure { font-size: 84px; }
   .hero h1 { font-size: 25px; margin-top: 10px; }
@@ -206,13 +207,26 @@ main .opacity-60 { opacity: 1; color: var(--muted); }
   .groups { font-size: 12.5px; }
   .groups span { padding-left: 3px; }
   .groups span + span { margin-left: 5px; }
+  /* Phone: group names are wider than their bars, so alternate rows and let each run into the empty space beside it */
+  .groups span { min-width: 0; white-space: nowrap; }
+  .groups span:first-child { white-space: normal; }
+  .groups span:nth-child(even) { grid-row: 2; }
+  .groups span:last-child { display: flex; justify-content: flex-end; border-left: 0; border-right: 2px solid var(--land-edge); padding-left: 0; padding-right: 3px; }
   .hint { display: none; }
+  /* Phone: tips anchor to the chart's edge, not the bar, so long names stay on screen */
+  .col { position: static; }
+  .col .tip, .col.first3 .tip { left: 0; right: auto; transform: none; max-width: 100%; white-space: normal; }
+  .col.right .tip { left: auto; right: 0; }
   .area, .panel { padding: 18px 16px 20px; }
   .ft-grid { grid-template-columns: 1fr 1fr; }
   .ft-grid > :first-child { grid-column: 1 / -1; }
 }
 
 /* Motion: the number counts up, bars grow, the average line draws in, the cards rise into place */
+@media (max-width: 360px) {
+  .groups { font-size: 11.5px; }
+}
+
 @media (prefers-reduced-motion: no-preference) {
   .count { animation: count 900ms cubic-bezier(.2,.7,.2,1) both; }
   .col .fill { animation: rise 750ms cubic-bezier(.2,.7,.2,1) both; animation-delay: calc(var(--i) * 40ms + 150ms); }

@@ -35,7 +35,8 @@ export default function Home() {
   const latest = readLatestCheck();
   // Index of each group's first bar, for the gap between groups.
   let seen = 0;
-  const starts = new Set(sections.map(([, s]) => (seen += s.predictions.length) - s.predictions.length));
+  const firstBar = sections.map(([, s]) => (seen += s.predictions.length) - s.predictions.length);
+  const starts = new Set(firstBar);
 
   return (
     <main>
@@ -78,7 +79,7 @@ export default function Home() {
                 {all.map((p, i) => (
                   <div
                     key={p.title}
-                    className={`col${i && starts.has(i) ? ' gstart' : ''}${i < 3 ? ' first3' : ''}${i >= all.length - 3 ? ' last3' : ''}`}
+                    className={`col${i && starts.has(i) ? ' gstart' : ''}${i < 3 ? ' first3' : ''}${i >= all.length - 3 ? ' last3' : ''}${i >= all.length / 2 ? ' right' : ''}`}
                     role="listitem"
                     tabIndex={0}
                     aria-label={`${label(p.title)}: ${p.progress} of 100`}
@@ -91,7 +92,7 @@ export default function Home() {
               </div>
             </div>
             <div className="groups" aria-hidden="true" style={{ gridTemplateColumns: `repeat(${all.length}, minmax(0, 1fr))` }}>
-              {sections.map(([key, s]) => <span key={key} style={{ gridColumn: `span ${s.predictions.length}` }}>{SHORT[key] ?? sentenceCase(s.title)}</span>)}
+              {sections.map(([key, s], k) => <span key={key} style={{ gridColumn: `${firstBar[k] + 1} / span ${s.predictions.length}` }}>{SHORT[key] ?? sentenceCase(s.title)}</span>)}
             </div>
             <p className="hint">Hover or tab to a bar to see which prediction it is.</p>
           </figure>
