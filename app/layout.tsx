@@ -8,10 +8,16 @@ import { LINKS, external } from '../components/links'
 import ErrorReporting from '../components/ErrorReporting'
 import './globals.css'
 
-const geist = localFont({
-  src: './fonts/GeistVF.woff',
-  variable: '--font-geist',
-  weight: '100 900',
+const figtree = localFont({
+  src: './fonts/figtree.woff2',
+  variable: '--font-figtree',
+  weight: '400 800',
+  display: 'swap',
+})
+const plexMono = localFont({
+  src: './fonts/plex-mono.woff2',
+  variable: '--font-plex-mono',
+  weight: '500',
   display: 'swap',
 })
 
@@ -50,18 +56,21 @@ export const metadata: Metadata = {
   },
 }
 
-function Wordmark() {
+// The tracker's own seal: AP letters in lamp gold (a Barnraising tool seal).
+function Seal({ size }: { size: number }) {
   return (
-    <Link className="wordmark" href="/">
-      <span className="mark" aria-hidden="true">
-        <svg width="16" height="16" viewBox="0 0 16 16" fill="#fff">
-          <rect x="1" y="9" width="3" height="6" rx="1" />
-          <rect x="6.5" y="5" width="3" height="10" rx="1" />
-          <rect x="12" y="1" width="3" height="14" rx="1" />
-        </svg>
-      </span>
-      AI Progress Tracker
-    </Link>
+    <svg className="seal" viewBox="0 0 48 48" width={size} height={size} aria-hidden="true" focusable="false">
+      <circle cx="24" cy="24" r="24" fill="var(--lamp)" />
+      <circle cx="24" cy="24" r="20.5" fill="none" stroke="var(--on-lamp)" strokeWidth="1.2" opacity=".55" />
+      <text x="24" y="30.6" textAnchor="middle" fontWeight="800" fontSize="17.5" letterSpacing="-.4" fill="var(--on-lamp)">AP</text>
+    </svg>
+  )
+}
+
+// Small Barnraising seal (under 48px), drawn in ink so it flips with the theme.
+function BarnraisingSeal() {
+  return (
+    <svg viewBox="0 0 96 96" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="48" cy="48" r="48" fill="var(--ink)" /><g transform="translate(48 48) scale(1.13) translate(-48 -50.5)"><g fill="none" stroke="var(--raised)" strokeWidth="6.4" strokeLinecap="round" strokeLinejoin="round"><path d="M30 73V46" /><path d="M66 73V46" /><path d="M21.5 46H74.5" /><path d="M25.5 46.5L48 26" /><path d="M70.5 46.5L48 26" /></g><rect x="39.5" y="56" width="17" height="19.5" rx="1" fill="var(--raised)" /></g></svg>
   )
 }
 
@@ -71,45 +80,58 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="en" className={geist.variable}>
+    <html lang="en" className={`${figtree.variable} ${plexMono.variable}`}>
       <body>
         <ErrorReporting />
         <a className="skip" href="#main">Skip to content</a>
-        <header className="wrap bar">
-          <Wordmark />
-          <nav aria-label="Primary">
-            <Link href="/#how" className="hide-sm">How scoring works</Link>
-            <a href={LINKS.essay} {...external}>Read the essay</a>
-          </nav>
+        <header className="hd">
+          <div className="wrap hd-in">
+            <Link className="brand" href="/">
+              <Seal size={44} />
+              <span><b>AI Progress Tracker</b><small>Part of Orchard, a Barnraising program</small></span>
+            </Link>
+            <nav className="nav" aria-label="Primary">
+              <Link href="/#how" className="opt">How scoring works</Link>
+              <a href={LINKS.essay} {...external}>Read the essay</a>
+            </nav>
+          </div>
         </header>
 
         <div id="main">{children}</div>
 
-        <footer>
-          <div className="wrap foot">
-            <div>
-              <Wordmark />
-              <p>An independent project tracking the predictions in Machines of Loving Grace. Not affiliated with Anthropic or Dario Amodei.</p>
-              <p className="family">
-                <a href="https://barnraising.foundation"><svg viewBox="0 0 96 96" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="48" cy="48" r="48" fill="#1b1f24" /><g transform="translate(48 48) scale(1.13) translate(-48 -50.5)"><g fill="none" stroke="#ffffff" strokeWidth="6.4" strokeLinecap="round" strokeLinejoin="round"><path d="M30 73V46" /><path d="M66 73V46" /><path d="M21.5 46H74.5" /><path d="M25.5 46.5L48 26" /><path d="M70.5 46.5L48 26" /></g><rect x="39.5" y="56" width="17" height="19.5" rx="1" fill="#ffffff" /></g></svg>Part of Orchard, a Barnraising program</a>
-                <span>Barnraising is a Pennsylvania nonprofit in formation.</span>
-              </p>
+        <footer className="ft">
+          <div className="wrap">
+            <div className="ft-grid">
+              <div>
+                <p className="name"><Seal size={32} />AI Progress Tracker</p>
+                <p>An independent project tracking the predictions in Machines of Loving Grace. Not affiliated with Anthropic or Dario Amodei.</p>
+              </div>
+              <nav aria-labelledby="ft-tracker">
+                <h2 id="ft-tracker">The tracker</h2>
+                <ul>
+                  <li><a href={LINKS.essay} {...external}>Read the essay</a></li>
+                  <li><a href={LINKS.changeLog} {...external}>Full change log</a></li>
+                  <li><a href={LINKS.github} {...external}>Source on GitHub</a></li>
+                  <li><a href={LINKS.reddit} {...external}>Reddit community</a></li>
+                </ul>
+              </nav>
+              <nav aria-labelledby="ft-site">
+                <h2 id="ft-site">This site</h2>
+                <ul>
+                  <li><a href={LINKS.bluesky} {...external}>Bluesky</a></li>
+                  <li><a href={LINKS.x} {...external}>X (Twitter)</a></li>
+                  <li><Link href="/privacy">Privacy</Link></li>
+                  <li><Link href="/terms">Terms</Link></li>
+                  <li><Link href="/accessibility">Accessibility</Link></li>
+                </ul>
+              </nav>
             </div>
-            <nav aria-label="Footer">
-              <a href={LINKS.essay} {...external}>Read the essay</a>
-              <a href={LINKS.bluesky} {...external}>Bluesky</a>
-              <a href={LINKS.x} {...external}>X (Twitter)</a>
-              <a href={LINKS.reddit} {...external}>Reddit community</a>
-              <a href={LINKS.github} {...external}>Source on GitHub</a>
-              <a href={LINKS.changeLog} {...external}>Full change log</a>
-              <Link href="/privacy">Privacy</Link>
-              <Link href="/terms">Terms</Link>
-              <Link href="/accessibility">Accessibility</Link>
-            </nav>
-          </div>
-          <div className="wrap fine">
-            <span>{`Scores updated ${formatDate(predictions.lastUpdated)} · Last checked ${formatDate(summary.generated_at.slice(0, 10))}`}</span>
-            <span>Code licensed GPL-3.0</span>
+            <div className="ft-base">
+              <p className="endorse"><a href="https://barnraising.foundation"><BarnraisingSeal />Part of Orchard, a Barnraising program</a></p>
+              <p>Barnraising is a Pennsylvania nonprofit in formation.</p>
+              <p>Painting: Charles Harold Davis, <a href="https://www.clevelandart.org/art/1938.132"><i>Spring on the Hillside</i></a>, c. 1920. The Cleveland Museum of Art, Bequest of Mrs. Henry A. Everett for the Dorothy Burnham Everett Memorial Collection, 1938.132. Open Access (CC0).</p>
+              <p className="fine"><span>{`Scores updated ${formatDate(predictions.lastUpdated)} · Last checked ${formatDate(summary.generated_at.slice(0, 10))}`}</span><span>Code licensed GPL-3.0</span></p>
+            </div>
           </div>
         </footer>
       </body>

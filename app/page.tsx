@@ -1,9 +1,9 @@
 import type { CSSProperties } from 'react';
 import predictionsData from '../data/predictions.json';
-import summary from '../data/last-run-summary.json';
 import { formatDate } from '../components/format';
 import { readLatestCheck } from '../components/latest-check';
 import { LINKS, external } from '../components/links';
+import { headline, SCORER, label, datesLine } from '../components/copy';
 
 type Evidence = { title: string; url: string; date: string };
 type Prediction = { title: string; description: string; progress: number; evidence: Evidence[] };
@@ -33,45 +33,70 @@ export default function Home() {
   const all = sections.flatMap(([, s]) => s.predictions);
   const avg = average(all);
   const latest = readLatestCheck();
+  // Index of each group's first bar, for the gap between groups.
+  let seen = 0;
+  const starts = new Set(sections.map(([, s]) => (seen += s.predictions.length) - s.predictions.length));
 
   return (
     <main>
+      {/* Above the fold, so it loads eagerly. */}
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        className="painting"
+        src="/img/davis-1200.webp"
+        srcSet="/img/davis-800.webp 800w, /img/davis-1200.webp 1200w, /img/davis-1800.webp 1800w"
+        sizes="100vw"
+        width={1800}
+        height={1450}
+        fetchPriority="high"
+        alt="Charles Harold Davis's painting Spring on the Hillside: a green hillside with stone walls and bare trees under a blue sky."
+      />
       <div className="wrap hero">
-        <div>
-          <p className="figure" aria-label={`${Math.round(avg)} percent`}>{Math.round(avg)}<span className="unit">%</span></p>
-          <h1>of the way to the future Machines of Loving Grace describes.</h1>
+        <div className="card">
+          <p className="figure"><span className="sr-only">{Math.round(avg)}%</span><span className="count" aria-hidden="true" style={{ '--to': Math.round(avg) } as CSSProperties}></span><span className="unit" aria-hidden="true">%</span></p>
+          <h1>{headline(all.length)}</h1>
           <p className="lede">Dario Amodei&apos;s 2024 essay made {all.length} predictions about what powerful AI could do for health, the mind, poverty and democracy. This page scores each one against the news, every week.</p>
-          <p className="meta">Average of all {all.length} scores. Updated {formatDate(lastUpdated)}; last checked {formatDate(summary.generated_at.slice(0, 10))}.</p>
+          <p className="meta">Average of all {all.length} scores. {datesLine(lastUpdated, latest).map((seg, i) => seg.iso ? <time key={i} dateTime={seg.iso}>{seg.text}</time> : seg.text)}</p>
           <div className="actions">
             <a className="btn primary" href="#all">See all {all.length} predictions</a>
             <a className="btn ghost" href={LINKS.reddit} {...external}>Discuss on Reddit</a>
           </div>
         </div>
 
-        <figure className="skyline-card" aria-labelledby="skyTitle" style={{ margin: 0 }}>
-          <figcaption className="skyline-head">
-            <strong id="skyTitle">Each prediction, scored 0 to 100</strong>
-            <span className="legend"><i aria-hidden="true"></i>Average {avg.toFixed(1)}</span>
-          </figcaption>
-          <div className="plot">
-            <div className="yaxis" aria-hidden="true">
-              {[100, 75, 50, 25, 0].map(v => <span key={v} style={{ bottom: `${v}%` }}>{v}</span>)}
+        <div className="side">
+          <figure className="chart" aria-labelledby="skyTitle">
+            <figcaption className="chart-head">
+              <strong id="skyTitle">Each prediction, scored 0 to 100</strong>
+              <span className="key"><i aria-hidden="true"></i>Average {avg.toFixed(1)}</span>
+            </figcaption>
+            <div className="plot">
+              <div className="yaxis" aria-hidden="true">
+                {[100, 75, 50, 25, 0].map(v => <span key={v} style={{ bottom: `${v}%` }}>{v}</span>)}
+              </div>
+              <div className="bars" role="list" style={{ gridTemplateColumns: `repeat(${all.length}, minmax(0, 1fr))` }}>
+                <span className="avg" style={{ bottom: `${avg}%` }}></span>
+                {all.map((p, i) => (
+                  <div
+                    key={p.title}
+                    className={`col${i && starts.has(i) ? ' gstart' : ''}${i < 3 ? ' first3' : ''}${i >= all.length - 3 ? ' last3' : ''}`}
+                    role="listitem"
+                    tabIndex={0}
+                    aria-label={`${label(p.title)}: ${p.progress} of 100`}
+                    style={{ '--i': i, '--h': `${100 - p.progress}%` } as CSSProperties}
+                  >
+                    <span className="fill" style={{ height: `${p.progress}%` }}></span>
+                    <span className="tip">{label(p.title)}<b>{p.progress}</b></span>
+                  </div>
+                ))}
+              </div>
             </div>
-            <div className="skyline" role="list" style={{ gridTemplateColumns: `repeat(${all.length}, 1fr)` }}>
-              <span className="avgline" style={{ bottom: `${avg}%` }}></span>
-              {all.map((p, i) => (
-                <div key={p.title} className="col" role="listitem" tabIndex={0} aria-label={`${p.title}: ${p.progress} of 100`} style={{ '--i': i } as CSSProperties}>
-                  <span className="fill" style={{ height: `${p.progress}%` }}></span>
-                  <span className="tip">{p.title}: {p.progress}</span>
-                </div>
-              ))}
+            <div className="groups" aria-hidden="true" style={{ gridTemplateColumns: `repeat(${all.length}, minmax(0, 1fr))` }}>
+              {sections.map(([key, s]) => <span key={key} style={{ gridColumn: `span ${s.predictions.length}` }}>{SHORT[key] ?? sentenceCase(s.title)}</span>)}
             </div>
-          </div>
-          <div className="groups" aria-hidden="true" style={{ gridTemplateColumns: sections.map(([, s]) => `${s.predictions.length}fr`).join(' ') }}>
-            {sections.map(([key, s]) => <span key={key}>{SHORT[key] ?? sentenceCase(s.title)}</span>)}
-          </div>
-          <p className="hint">Hover or tab to a bar to see which prediction it is.</p>
-        </figure>
+            <p className="hint">Hover or tab to a bar to see which prediction it is.</p>
+          </figure>
+          <p className="scorer">{SCORER}</p>
+        </div>
       </div>
 
       <section className="wrap block" id="all" aria-labelledby="allTitle">
@@ -82,7 +107,7 @@ export default function Home() {
             <article key={key} className={`area${s.predictions.length > 4 ? ' wide' : ''}`} aria-labelledby={`h-${key}`}>
               <div className="area-head">
                 <h3 id={`h-${key}`}>{sentenceCase(s.title)}</h3>
-                <span className="avg">{Math.round(average(s.predictions))}%<small>average</small></span>
+                <span className="avg-pct">{Math.round(average(s.predictions))}%<small>average</small></span>
               </div>
               <p>{s.description}</p>
               <ul className="preds">
@@ -90,13 +115,13 @@ export default function Home() {
                   const newest = [...p.evidence].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 3);
                   return (
                     <li key={p.title} className="pred">
-                      <div className="pred-row"><b>{p.title}</b><span className="val">{p.progress}%</span></div>
+                      <div className="pred-row"><b>{label(p.title)}</b><span className="val">{p.progress}%</span></div>
                       <p>{p.description}</p>
-                      <div className="meter" role="meter" aria-valuemin={0} aria-valuemax={100} aria-valuenow={p.progress} aria-label={p.title}><i style={{ width: `${p.progress}%` }}></i></div>
+                      <div className="meter" role="meter" aria-valuemin={0} aria-valuemax={100} aria-valuenow={p.progress} aria-label={label(p.title)}><i style={{ width: `${p.progress}%` }}></i></div>
                       {newest.map(e => (
                         <div key={e.url} className="source">
                           <ExternalIcon />
-                          <span><a href={e.url} {...external}>{e.title}</a>, {formatDate(e.date, true)}</span>
+                          <span><a href={e.url} {...external}>{e.title}</a>, <time dateTime={e.date}>{formatDate(e.date, true)}</time></span>
                         </div>
                       ))}
                     </li>
@@ -116,7 +141,7 @@ export default function Home() {
             <h3>Latest check</h3>
             {latest && (
               <>
-                <p className="when">{formatDate(latest.date)}</p>
+                <p className="when"><time dateTime={latest.date}>{formatDate(latest.date)}</time></p>
                 {latest.text && <p>{latest.text}</p>}
                 {latest.noChanges && <p>No score changed this week.</p>}
                 {!latest.text && !latest.noChanges && latest.moves.length === 0 && <p>The next weekly check runs on Monday.</p>}
@@ -127,7 +152,7 @@ export default function Home() {
                       return (
                         <li key={m.prediction} className={`move${down ? '' : ' up'}`}>
                           {down ? <ArrowDown /> : <ArrowUp />}
-                          <span><b>{m.prediction}</b><small>{m.note}</small></span>
+                          <span><b>{label(m.prediction)}</b><small>{m.note}</small></span>
                           <span className="delta">{down ? 'Down' : 'Up'} {Math.abs(m.to - m.from)} to {m.to}%</span>
                         </li>
                       );
