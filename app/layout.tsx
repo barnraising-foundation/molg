@@ -90,6 +90,10 @@ export default function RootLayout({
             <div>
               <Wordmark />
               <p>An independent project tracking the predictions in Machines of Loving Grace. Not affiliated with Anthropic or Dario Amodei.</p>
+              <p className="family">
+                <a href="https://barnraising.foundation"><svg viewBox="0 0 96 96" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="48" cy="48" r="48" fill="#1b1f24" /><g transform="translate(48 48) scale(1.13) translate(-48 -50.5)"><g fill="none" stroke="#ffffff" strokeWidth="6.4" strokeLinecap="round" strokeLinejoin="round"><path d="M30 73V46" /><path d="M66 73V46" /><path d="M21.5 46H74.5" /><path d="M25.5 46.5L48 26" /><path d="M70.5 46.5L48 26" /></g><rect x="39.5" y="56" width="17" height="19.5" rx="1" fill="#ffffff" /></g></svg>Part of Orchard, a Barnraising program</a>
+                <span>Barnraising is a Pennsylvania nonprofit in formation.</span>
+              </p>
             </div>
             <nav aria-label="Footer">
               <a href={LINKS.essay} {...external}>Read the essay</a>
