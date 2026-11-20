@@ -31,21 +31,12 @@ export const metadata: Metadata = {
     url: 'https://aiprogresstracker.com',
     siteName: 'AI Progress Tracker',
     type: 'website',
-    images: [
-      {
-        url: '/og.png',
-        width: 1200,
-        height: 630,
-        alt: 'Machines of Loving Grace — AI Progress Tracker',
-      },
-    ],
   },
   twitter: {
     card: 'summary_large_image',
     site: '@AIProgressTrkr',
     title: 'Machines of Loving Grace Tracker: Dario Amodei\'s AI Predictions',
     description: 'Tracking progress toward the predictions in Dario Amodei\'s essay Machines of Loving Grace on how AI could transform the world for the better.',
-    images: ['/og.png'],
   },
   alternates: {
     canonical: 'https://aiprogresstracker.com',

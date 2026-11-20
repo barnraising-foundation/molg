@@ -4,3 +4,7 @@
   Permissions-Policy: camera=(), microphone=(), geolocation=()
   X-Frame-Options: DENY
   Content-Security-Policy: default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://cloudflareinsights.com https://errors.memoryalpha.net; frame-ancestors 'none'; form-action 'self'
+
+# Share image is exported without an extension (Next metadata route); name its type so nosniff does not break it.
+/opengraph-image
+  Content-Type: image/png
