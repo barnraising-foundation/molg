@@ -16,36 +16,37 @@ export default function PrivacyPage() {
         there&apos;s nothing to sign up for here.
       </p>
 
-      <h2 className="text-xl font-semibold mt-8 mb-3">What I collect</h2>
+      <h2 className="text-xl font-semibold mt-8 mb-3">What we collect</h2>
       <p className="mb-6">
-        Almost nothing. There&apos;s no account, no newsletter, and no contact form on this site.
-        For traffic numbers I use Cloudflare Web Analytics, which is privacy-first: it&apos;s
-        aggregate, doesn&apos;t use cookies, and doesn&apos;t build a profile of you. My host
-        (Cloudflare) also keeps standard server logs for security and performance.
+        Almost nothing. There&apos;s no account, no newsletter and no contact form on this site.
+        For traffic numbers we use Cloudflare Web Analytics. It counts visits in total,
+        doesn&apos;t use cookies and doesn&apos;t build a profile of you. Our host, Cloudflare,
+        also keeps standard server logs for security and performance.
       </p>
       <p className="mb-6">
         If a page breaks in your browser, the site sends a short JavaScript error report (what
         failed and which page, without the part of the address after a &ldquo;?&rdquo;) to an
-        error tracker I run myself. It doesn&apos;t include your name, email, IP address, or
+        error tracker we run ourselves. It doesn&apos;t include your name, email, IP address or
         anything you typed.
       </p>
 
       <h2 className="text-xl font-semibold mt-8 mb-3">No ad networks</h2>
       <p className="mb-6">
-        I don&apos;t run ads, and I don&apos;t sell or share data about visitors. There isn&apos;t
-        any to sell.
+        We don&apos;t run ads, and we don&apos;t sell or share data about visitors. There
+        isn&apos;t any to sell.
       </p>
 
       <h2 className="text-xl font-semibold mt-8 mb-3">Links out</h2>
       <p className="mb-6">
-        The tracker links to source material — essays, news, and reports. Those sites have their
+        The tracker links to source material: essays, news and reports. Those sites have their
         own privacy policies.
       </p>
 
       <h2 className="text-xl font-semibold mt-8 mb-3">Contact</h2>
       <p className="mb-6">
-        Questions? Reach me through the contact form at{' '}
-        <a className="underline" href="https://jordankrueger.com/#contact">jordankrueger.com</a>.
+        Questions? Write to{' '}
+        <a className="underline" href="mailto:hello@aiprogresstracker.com">hello@aiprogresstracker.com</a>.
+        Mail sent there is forwarded to Jordan Krueger.
       </p>
     </main>
   )
