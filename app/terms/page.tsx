@@ -20,8 +20,8 @@ export default function TermsPage() {
 
       <h2 className="text-xl font-semibold mt-8 mb-3">The content</h2>
       <p className="mb-6">
-        This is an independent scorecard tracking the predictions in Dario Amodei&apos;s essay
-        &ldquo;Machines of Loving Grace.&rdquo; It isn&apos;t affiliated with or endorsed by
+        This is an independent scorecard, part of Orchard, a Barnraising program. It tracks the
+        predictions in Dario Amodei&apos;s essay &ldquo;Machines of Loving Grace.&rdquo; It isn&apos;t affiliated with or endorsed by
         Anthropic or Dario Amodei. We assess progress as best we can from public sources, so
         treat it as informed opinion, not authoritative fact.
       </p>
@@ -39,8 +39,7 @@ export default function TermsPage() {
 
       <h2 className="text-xl font-semibold mt-8 mb-3">No warranty</h2>
       <p className="mb-6">
-        The tracker is part of Orchard, a Barnraising program, and it&apos;s provided as is.
-        Statuses and evidence can be incomplete or out of date, and links to other sites are
+        The tracker is provided as is. Statuses and evidence can be incomplete or out of date, and links to other sites are
         their authors&apos; responsibility, not ours.
       </p>
 
