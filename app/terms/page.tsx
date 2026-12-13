@@ -9,10 +9,7 @@ export default function TermsPage() {
   return (
     <main className="mx-auto max-w-2xl px-6 py-16 leading-relaxed">
       <h1 className="text-3xl font-bold mb-2">Terms</h1>
-<<<<<<< HEAD
-=======
       <p className="text-[var(--muted)] mb-8">Last updated: November 22, 2026</p>
->>>>>>> 1269bcc (Policy pages: we voice, Orchard program, hello@ contact, CC BY 4.0 text)
 
       <p className="mb-6">
         The AI Progress Tracker is a free, read-only project. A few common-sense notes.
