@@ -9,7 +9,7 @@ export default function PrivacyPage() {
   return (
     <main className="mx-auto max-w-2xl px-6 py-16 leading-relaxed">
       <h1 className="text-3xl font-bold mb-2">Privacy</h1>
-      <p className="text-[var(--muted)] mb-8">Last updated: December 11, 2026</p>
+      <p className="text-[var(--muted)] mb-8">Last updated: December 13, 2026</p>
 
       <p className="mb-6">
         The AI Progress Tracker is a static site. It doesn&apos;t ask for your information, and
@@ -30,6 +30,18 @@ export default function PrivacyPage() {
         anything you typed.
       </p>
 
+      <h2 className="text-xl font-semibold mt-8 mb-3">Cookies</h2>
+      <p className="mb-6">
+        We set no cookies of our own. Cloudflare may set a short-lived security cookie.
+      </p>
+
+      <h2 className="text-xl font-semibold mt-8 mb-3">Do Not Track and Global Privacy Control</h2>
+      <p className="mb-6">
+        We don&apos;t track you across other sites, and we don&apos;t sell or share your
+        information, so we already do what these browser signals ask. Your browser doesn&apos;t
+        need to send them, and nothing changes if it does.
+      </p>
+
       <h2 className="text-xl font-semibold mt-8 mb-3">No ad networks</h2>
       <p className="mb-6">
         We don&apos;t run ads, and we don&apos;t sell or share data about visitors. There
@@ -40,6 +52,19 @@ export default function PrivacyPage() {
       <p className="mb-6">
         The tracker links to source material: essays, news and reports. Those sites have their
         own privacy policies.
+      </p>
+
+      <h2 className="text-xl font-semibold mt-8 mb-3">Seeing or changing your information</h2>
+      <p className="mb-6">
+        We hold nothing about you beyond the server logs and error reports described above. To
+        ask what we hold, or to have it corrected or deleted, write to{' '}
+        <a className="underline" href="mailto:hello@aiprogresstracker.com">hello@aiprogresstracker.com</a>.
+        We&apos;ll answer within 45 days.
+      </p>
+
+      <h2 className="text-xl font-semibold mt-8 mb-3">Changes to this page</h2>
+      <p className="mb-6">
+        When we change this page, we update the date at the top.
       </p>
 
       <h2 className="text-xl font-semibold mt-8 mb-3">Contact</h2>
