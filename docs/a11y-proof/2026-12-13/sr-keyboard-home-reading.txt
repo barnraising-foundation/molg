@@ -1,0 +1,420 @@
+document
+link, Skip to content
+banner
+link, AI Progress Tracker Part of Orchard, a Barnraising program
+AI Progress Tracker
+Part of Orchard, a Barnraising program
+end of link, AI Progress Tracker Part of Orchard, a Barnraising program
+navigation, Primary
+link, How scoring works
+link, Read the essay
+end of navigation, Primary
+end of banner
+main
+image, Charles Harold Davis's painting Spring on the Hillside: a green hillside with stone walls and bare trees under a blue sky.
+paragraph
+18
+%
+end of paragraph
+heading, of the way toward the 18 predictions in Machines of Loving Grace., level 1
+paragraph
+Dario Amodei's 2024 essay made
+18
+predictions about what powerful AI could do for health, the mind, poverty and democracy. This page scores each one against the news, every week.
+end of paragraph
+paragraph
+Average of all
+18
+scores.
+Scores last changed
+time
+November 30, 2026
+end of time
+.
+The latest weekly check, on
+time
+December 7
+end of time
+, changed nothing.
+end of paragraph
+link, See all 18 predictions
+See all
+18
+predictions
+end of link, See all 18 predictions
+link, Discuss on Reddit
+figure, Each prediction, scored 0 to 100
+caption
+strong
+Each prediction, scored 0 to 100
+end of strong
+Average
+17.9
+end of caption
+list
+listitem, Infectious Disease Prevention: 31 of 100, level 1, position 1, set size 18
+listitem, Cancer Treatment: 20 of 100, level 1, position 2, set size 18
+listitem, Genetic Disease: 30 of 100, level 1, position 3, set size 18
+listitem, Alzheimer's Prevention: 15 of 100, level 1, position 4, set size 18
+listitem, Biological Freedom: 25 of 100, level 1, position 5, set size 18
+listitem, Lifespan Extension: 10 of 100, level 1, position 6, set size 18
+listitem, Mental Illness Treatment: 20 of 100, level 1, position 7, set size 18
+listitem, Structural Conditions: 10 of 100, level 1, position 8, set size 18
+listitem, Genetic Prevention: 15 of 100, level 1, position 9, set size 18
+listitem, Everyday Enhancement: 30 of 100, level 1, position 10, set size 18
+listitem, Health Distribution: 10 of 100, level 1, position 11, set size 18
+listitem, Economic Growth: 5 of 100, level 1, position 12, set size 18
+listitem, Food Security: 15 of 100, level 1, position 13, set size 18
+listitem, Climate Change: 20 of 100, level 1, position 14, set size 18
+listitem, Democracies Ahead in AI: 23 of 100, level 1, position 15, set size 18
+listitem, Information Environment: 14 of 100, level 1, position 16, set size 18
+listitem, Legal Systems: 10 of 100, level 1, position 17, set size 18
+listitem, Government Services: 20 of 100, level 1, position 18, set size 18
+end of list
+paragraph
+Hover or tab to a bar to see which prediction it is.
+end of paragraph
+end of figure, Each prediction, scored 0 to 100
+paragraph
+Claude, an AI model from Anthropic (the company Dario Amodei runs), does the weekly scoring. Code caps how far a score can move, and every change is logged with its source.
+end of paragraph
+region, All 18 predictions
+heading, All 18 predictions, level 2
+All
+18
+predictions
+end of heading, All 18 predictions, level 2
+paragraph
+Grouped the way the essay groups them. A score is the tracker's judgment of how far the world has moved toward that prediction, not a measurement.
+end of paragraph
+article, Biology and physical health
+heading, Biology and physical health, level 3
+22
+%
+average
+paragraph
+Timeline: 5-10 years after powerful AI development to achieve '50-100 years of progress'
+end of paragraph
+list
+listitem, level 1, position 1, set size 6
+Infectious Disease Prevention
+31
+%
+paragraph
+Reliable prevention and treatment of nearly all natural infectious disease
+end of paragraph
+meter, Infectious Disease Prevention, min value 0, max value 100, 31
+link, Measles deaths hit historic low, but US, Mexico and Bolivia lose elimination status
+,
+time
+Nov 27, 2026
+end of time
+link, Pennsylvania officials report state's third death involving measles
+,
+time
+Sep 14, 2026
+end of time
+end of listitem, level 1, position 1, set size 6
+listitem, level 1, position 2, set size 6
+Cancer Treatment
+20
+%
+paragraph
+95%+ reduction in cancer mortality and incidence
+end of paragraph
+meter, Cancer Treatment, min value 0, max value 100, 20
+end of listitem, level 1, position 2, set size 6
+listitem, level 1, position 3, set size 6
+Genetic Disease
+30
+%
+paragraph
+Prevention and cures for most genetic diseases through improved screening and CRISPR advances
+end of paragraph
+meter, Genetic Disease, min value 0, max value 100, 30
+end of listitem, level 1, position 3, set size 6
+listitem, level 1, position 4, set size 6
+Alzheimer's Prevention
+15
+%
+paragraph
+Understanding and prevention of Alzheimer's disease
+end of paragraph
+meter, Alzheimer's Prevention, min value 0, max value 100, 15
+end of listitem, level 1, position 4, set size 6
+listitem, level 1, position 5, set size 6
+Biological Freedom
+25
+%
+paragraph
+Enhanced control over weight, appearance, reproduction, and other biological processes
+end of paragraph
+meter, Biological Freedom, min value 0, max value 100, 25
+end of listitem, level 1, position 5, set size 6
+listitem, level 1, position 6, set size 6
+Lifespan Extension
+10
+%
+paragraph
+Doubling of human lifespan to ~150 years
+end of paragraph
+meter, Lifespan Extension, min value 0, max value 100, 10
+end of listitem, level 1, position 6, set size 6
+end of list
+end of article, Biology and physical health
+article, Neuroscience and mental health
+heading, Neuroscience and mental health, level 3
+19
+%
+average
+paragraph
+Accelerated progress in understanding and treating mental health conditions
+end of paragraph
+list
+listitem, level 1, position 1, set size 4
+Mental Illness Treatment
+20
+%
+paragraph
+Effective treatments for most mental illnesses including PTSD, depression, schizophrenia
+end of paragraph
+meter, Mental Illness Treatment, min value 0, max value 100, 20
+end of listitem, level 1, position 1, set size 4
+listitem, level 1, position 2, set size 4
+Structural Conditions
+10
+%
+paragraph
+Solutions for 'structural' conditions like psychopathy and some forms of autism
+end of paragraph
+meter, Structural Conditions, min value 0, max value 100, 10
+end of listitem, level 1, position 2, set size 4
+listitem, level 1, position 3, set size 4
+Genetic Prevention
+15
+%
+paragraph
+Genetic screening to prevent mental illness while preserving positive traits
+end of paragraph
+meter, Genetic Prevention, min value 0, max value 100, 15
+end of listitem, level 1, position 3, set size 4
+listitem, level 1, position 4, set size 4
+Everyday Enhancement
+30
+%
+paragraph
+Solutions for common issues like focus, mood, and anxiety management
+end of paragraph
+meter, Everyday Enhancement, min value 0, max value 100, 30
+end of listitem, level 1, position 4, set size 4
+end of list
+end of article, Neuroscience and mental health
+article, Economic development and poverty
+heading, Economic development and poverty, level 3
+13
+%
+average
+paragraph
+Rapid economic growth and reduction in global inequality
+end of paragraph
+list
+listitem, level 1, position 1, set size 4
+Health Distribution
+10
+%
+paragraph
+50% of AI-driven health benefits reaching poorest countries
+end of paragraph
+meter, Health Distribution, min value 0, max value 100, 10
+end of listitem, level 1, position 1, set size 4
+listitem, level 1, position 2, set size 4
+Economic Growth
+5
+%
+paragraph
+20% annual GDP growth in developing world
+end of paragraph
+meter, Economic Growth, min value 0, max value 100, 5
+end of listitem, level 1, position 2, set size 4
+listitem, level 1, position 3, set size 4
+Food Security
+15
+%
+paragraph
+Second Green Revolution through AI-driven agricultural advances
+end of paragraph
+meter, Food Security, min value 0, max value 100, 15
+end of listitem, level 1, position 3, set size 4
+listitem, level 1, position 4, set size 4
+Climate Change
+20
+%
+paragraph
+Major advances in carbon removal and clean energy technology
+end of paragraph
+meter, Climate Change, min value 0, max value 100, 20
+end of listitem, level 1, position 4, set size 4
+end of list
+end of article, Economic development and poverty
+article, Peace and governance
+heading, Peace and governance, level 3
+17
+%
+average
+paragraph
+AI's impact on democracy, peace, and governance
+end of paragraph
+list
+listitem, level 1, position 1, set size 4
+Democracies Ahead in AI
+23
+%
+paragraph
+Democratic coalition gaining clear advantage in AI capabilities
+end of paragraph
+meter, Democracies Ahead in AI, min value 0, max value 100, 23
+link, White House dismisses all 22 members of the National Science Board (MIT Technology Review)
+,
+time
+May 1, 2026
+end of time
+end of listitem, level 1, position 1, set size 4
+listitem, level 1, position 2, set size 4
+Information Environment
+14
+%
+paragraph
+Creation of globally free information environment
+end of paragraph
+meter, Information Environment, min value 0, max value 100, 14
+link, Six in seven journalist murders go unpunished, UNESCO reports
+,
+time
+Nov 2, 2026
+end of time
+end of listitem, level 1, position 2, set size 4
+listitem, level 1, position 3, set size 4
+Legal Systems
+10
+%
+paragraph
+AI improving impartiality and fairness in legal systems
+end of paragraph
+meter, Legal Systems, min value 0, max value 100, 10
+end of listitem, level 1, position 3, set size 4
+listitem, level 1, position 4, set size 4
+Government Services
+20
+%
+paragraph
+Enhanced provision and accessibility of government services
+end of paragraph
+meter, Government Services, min value 0, max value 100, 20
+end of listitem, level 1, position 4, set size 4
+end of list
+end of article, Peace and governance
+end of region, All 18 predictions
+region, How a score moves
+heading, How a score moves, level 2
+paragraph
+Every Monday a script reads the week's science, health and policy news and asks an AI model to check it against strict rules. Code enforces the limits, and every change is logged with its source.
+end of paragraph
+heading, Latest check, level 3
+paragraph
+time
+December 7, 2026
+end of time
+end of paragraph
+paragraph
+I reviewed this week's articles and found nothing that meets the rules for a change. The closest candidates were an MIT Technology Review piece on AI taking over parts of the drug industry and the Nature profile of the oncologist behind a pancreatic cancer treatment.
+end of paragraph
+paragraph
+No score changed this week.
+end of paragraph
+paragraph
+link, Every past check, with sources
+end of paragraph
+heading, The rules, level 3
+list
+listitem, level 1, position 1, set size 4
+Up only with AI and proof
+AI played a direct, named part, and the evidence is peer-reviewed, a regulator's decision, official data, or something already in use.
+end of listitem, level 1, position 1, set size 4
+listitem, level 1, position 2, set size 4
+Down on the same kind of proof
+An official statistic worsening, a policy reversal, or a documented failure, whether or not AI was involved.
+end of listitem, level 1, position 2, set size 4
+listitem, level 1, position 3, set size 4
+Never counted
+Announcements, funding rounds, animal studies, opinion pieces and predictions.
+end of listitem, level 1, position 3, set size 4
+listitem, level 1, position 4, set size 4
+Small steps
+At most 3 points per change, one change per prediction per week, and each article counts once.
+end of listitem, level 1, position 4, set size 4
+end of list
+end of region, How a score moves
+end of main
+contentinfo
+paragraph
+AI Progress Tracker
+end of paragraph
+paragraph
+An independent project tracking the predictions in Machines of Loving Grace. Not affiliated with Anthropic or Dario Amodei.
+end of paragraph
+navigation, The tracker
+heading, The tracker, level 2
+list
+listitem, level 1, position 1, set size 4
+link, Read the essay
+end of listitem, level 1, position 1, set size 4
+listitem, level 1, position 2, set size 4
+link, Full change log
+end of listitem, level 1, position 2, set size 4
+listitem, level 1, position 3, set size 4
+link, Source on GitHub
+end of listitem, level 1, position 3, set size 4
+listitem, level 1, position 4, set size 4
+link, Reddit community
+end of listitem, level 1, position 4, set size 4
+end of list
+end of navigation, The tracker
+navigation, This site
+heading, This site, level 2
+list
+listitem, level 1, position 1, set size 5
+link, Bluesky
+end of listitem, level 1, position 1, set size 5
+listitem, level 1, position 2, set size 5
+link, X (Twitter)
+end of listitem, level 1, position 2, set size 5
+listitem, level 1, position 3, set size 5
+link, Privacy
+end of listitem, level 1, position 3, set size 5
+listitem, level 1, position 4, set size 5
+link, Terms
+end of listitem, level 1, position 4, set size 5
+listitem, level 1, position 5, set size 5
+link, Accessibility
+end of listitem, level 1, position 5, set size 5
+end of list
+end of navigation, This site
+paragraph
+link, Part of Orchard, a Barnraising program
+end of paragraph
+paragraph
+Barnraising is a Pennsylvania nonprofit in formation.
+end of paragraph
+paragraph
+Painting: Charles Harold Davis,
+link, Spring on the Hillside
+Spring on the Hillside
+end of link, Spring on the Hillside
+, c. 1920. The Cleveland Museum of Art, Bequest of Mrs. Henry A. Everett for the Dorothy Burnham Everett Memorial Collection, 1938.132. Open Access (CC0).
+end of paragraph
+paragraph
+Scores updated November 30, 2026 · Last checked December 7, 2026
+Code licensed GPL-3.0
+end of paragraph
+end of contentinfo
+end of document

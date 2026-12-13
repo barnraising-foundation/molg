@@ -3,6 +3,7 @@ import Link from 'next/link'
 
 export const metadata: Metadata = {
   title: 'Page not found — AI Progress Tracker',
+  description: 'There is no page at this address on the AI Progress Tracker.',
   robots: { index: false },
 }
 

@@ -1,0 +1,5 @@
+/ a11y=100 perf=88 LCP=3.96s CLS=0.003 (mobile, local build, lighthouse 12.8.2)
+/privacy a11y=100 perf=89 LCP=3.75s CLS=0.000 (mobile, local build, lighthouse 12.8.2)
+/terms a11y=100 perf=92 LCP=3.30s CLS=0.000 (mobile, local build, lighthouse 12.8.2)
+/accessibility a11y=100 perf=92 LCP=3.30s CLS=0.000 (mobile, local build, lighthouse 12.8.2)
+/404 a11y=100 perf=92 LCP=3.30s CLS=0.000 (mobile, local build, lighthouse 12.8.2)

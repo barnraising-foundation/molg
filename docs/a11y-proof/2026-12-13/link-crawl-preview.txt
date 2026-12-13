@@ -1,0 +1,2 @@
+internal 19 ok=19, anchors 9, outside 14 (non-200: 0)
+internal links, anchors and files: all load

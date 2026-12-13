@@ -1,0 +1,6 @@
+https://be26406a.molg.pages.dev/ run1 perf=100 LCP=1.88s CLS=0.003 LCP-el="<img class=\"painting\" src=\"https://be26406a.molg.pages.dev/img/davis-800.webp\" srcset
+https://be26406a.molg.pages.dev/ run2 perf=100 LCP=1.82s CLS=0.003 LCP-el="<img class=\"painting\" src=\"https://be26406a.molg.pages.dev/img/davis-800.webp\" srcset
+https://be26406a.molg.pages.dev/privacy run1 perf=100 LCP=1.52s CLS=0.000 LCP-el="<p class=\"mb-6\">"
+https://be26406a.molg.pages.dev/privacy run2 perf=100 LCP=1.51s CLS=0.000 LCP-el="<p class=\"mb-6\">"
+https://aiprogresstracker.com/ run1 perf=98 LCP=2.31s CLS=0.000 LCP-el="<p class=\"lede\">"
+https://aiprogresstracker.com/ run2 perf=98 LCP=2.33s CLS=0.000 LCP-el="<p class=\"lede\">"

@@ -3,6 +3,7 @@ import type { Metadata } from 'next'
 export const metadata: Metadata = {
   title: 'Privacy — AI Progress Tracker',
   description: 'What the AI Progress Tracker collects (almost nothing).',
+  alternates: { canonical: '/privacy' },
 }
 
 export default function PrivacyPage() {

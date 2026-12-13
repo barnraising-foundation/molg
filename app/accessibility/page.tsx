@@ -4,6 +4,7 @@ import Link from 'next/link'
 export const metadata: Metadata = {
   title: 'Accessibility — AI Progress Tracker',
   description: 'How accessibility is handled on the AI Progress Tracker and how to report a barrier.',
+  alternates: { canonical: '/accessibility' },
 }
 
 export default function AccessibilityPage() {

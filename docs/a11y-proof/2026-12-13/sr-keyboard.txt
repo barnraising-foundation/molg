@@ -1,0 +1,38 @@
+/ 1440 light: reader 420 phrases; outline 12333323322; 22 links
+/ 1440 light: 40 tab stops, axe 0
+/privacy 1440 light: reader 123 phrases; outline 12222222222; 17 links
+/privacy 1440 light: 17 tab stops, axe 0
+/terms 1440 light: reader 106 phrases; outline 1222222; 18 links
+/terms 1440 light: 18 tab stops, axe 0
+/accessibility 1440 light: reader 108 phrases; outline 1222222; 17 links
+/accessibility 1440 light: 17 tab stops, axe 0
+/404 1440 light: reader 84 phrases; outline 122; 16 links
+/404 1440 light: 16 tab stops, axe 0
+/ 1440 dark: 40 tab stops, axe 0
+/privacy 1440 dark: 17 tab stops, axe 0
+/terms 1440 dark: 18 tab stops, axe 0
+/accessibility 1440 dark: 17 tab stops, axe 0
+/404 1440 dark: 16 tab stops, axe 0
+/ 375 light: 39 tab stops, axe 0
+/privacy 375 light: 16 tab stops, axe 0
+/terms 375 light: 17 tab stops, axe 0
+/accessibility 375 light: 16 tab stops, axe 0
+/404 375 light: 15 tab stops, axe 0
+/ 375 dark: 39 tab stops, axe 0
+/privacy 375 dark: 16 tab stops, axe 0
+/terms 375 dark: 17 tab stops, axe 0
+/accessibility 375 dark: 16 tab stops, axe 0
+/404 375 dark: 15 tab stops, axe 0
+chromium reflow-320: checked 5 pages
+chromium zoom-200: checked 5 pages
+chromium phone-landscape: checked 5 pages
+chromium text-spacing: checked 5 pages
+webkit reflow-320: checked 5 pages
+webkit zoom-200: checked 5 pages
+webkit phone-landscape: checked 5 pages
+webkit text-spacing: checked 5 pages
+firefox reflow-320: checked 5 pages
+firefox zoom-200: checked 5 pages
+firefox phone-landscape: checked 5 pages
+firefox text-spacing: checked 5 pages
+ALL PASS

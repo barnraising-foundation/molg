@@ -3,6 +3,7 @@ import type { Metadata } from 'next'
 export const metadata: Metadata = {
   title: 'Terms — AI Progress Tracker',
   description: 'The common-sense terms for using the AI Progress Tracker.',
+  alternates: { canonical: '/terms' },
 }
 
 export default function TermsPage() {
