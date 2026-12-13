@@ -1,0 +1,10 @@
+ok   / -> 200 (planned 200)
+ok   /privacy -> 200 (planned 200)
+ok   /terms -> 200 (planned 200)
+ok   /accessibility -> 200 (planned 200)
+ok   /llms.txt -> 200 (planned 200)
+ok   /robots.txt -> 200 (planned 200)
+ok   /sitemap.xml -> 200 (planned 200)
+ok   /favicon.ico -> 200 (planned 200)
+ok   /og.png -> 301 /opengraph-image (planned 301 /opengraph-image)
+all 9 old URLs as planned
