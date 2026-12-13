@@ -2,7 +2,7 @@
 const fs = require('fs');
 const { chromium, webkit, firefox } = require('playwright');
 const AxeBuilder = require('@axe-core/playwright').default;
-const SR = fs.readFileSync('/Users/jordankrueger/ClaudeCode/side-hustle/civic/barnraising/site/node_modules/@guidepup/virtual-screen-reader/lib/esm/index.browser.js', 'utf8');
+const SR = fs.readFileSync(process.env.SR_BUNDLE || require.resolve('@guidepup/virtual-screen-reader/lib/esm/index.browser.js'), 'utf8');
 const BASE = process.argv[2], OUT = process.argv[3];
 const PAGES = ['/', '/privacy', '/terms', '/accessibility', '/404'];
 const log = []; let fail = 0;
