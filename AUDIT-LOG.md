@@ -3,6 +3,14 @@
 Automated weekly evaluation of AI progress predictions.
 Each entry shows what was scanned, what changed, and why.
 
+## 2026-12-15
+
+**Articles found:** 201 | **Sent to the model:** 80 | **Overall progress:** 17.9%
+
+**No changes this week.**
+
+**Summary:** I went through this week's articles for solid evidence tied to the essay's predictions and found nothing that met the rules. Several stories came close on topic but failed the tests. Lilly's GLP-1 pill won another FDA approval, which is a regulatory decision, but AI played no named role, so it does not move Biological Freedom. A Science Daily story on engineering tobacco plants to make the cancer drug taxol is early-stage work with no AI role. An MIT Technology Review piece on AI in IVF says outright that it is unclear whether the tools help. Nature pieces on AI in mathematics and OpenAI's maths claims are outside the tracked categories. Dual flu outbreaks with H5N1 in the Pacific Northwest and Ohio's first measles death in decades are public-health setbacks, but they are not clear documented reversals of AI-driven progress, so I made no downward change. Doctor AI clones for market research, and the Cabaletta CAR-T pause and the Capricor rejection, have no matching AI-driven progress or are not relevant to any prediction. Government items, including the EPA records story and the wind power approvals story, do not bear directly on the governance predictions. No scores change.
+
 ## 2026-12-07
 
 **Articles found:** 192 | **Sent to the model:** 80 | **Overall progress:** 17.9%
